@@ -12,7 +12,7 @@ function Prinipal(props) {
   return (
     <div className="padre">
       <div className="titulo">
-        <h1 className="text-center mt-5">Hello word</h1>
+        <h1 className="text-center mt-5">Helo word</h1>
       </div>
       <div className="nav">
         <span>
